@@ -1,0 +1,16 @@
+directories:
+  output: release
+  buildResources: build
+appId: com.asd.character-sheet
+productName: ASD Character Sheet
+files:
+  - filter:
+      - dist/**/*
+      - dist-electron/**/*
+win:
+  target: nsis
+mac:
+  target: dmg
+linux:
+  target: AppImage
+electronVersion: 31.7.7
